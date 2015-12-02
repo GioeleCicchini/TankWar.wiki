@@ -16,10 +16,10 @@ Il Sistema deve prevedere una facilità di utilizzo molto alta in quanto gli ute
 Il Sistema non prevede particolari requisiti di prestazioni.
 
 ## Sostenibilità
-* Adattabilità
+* **Adattabilità**
 Si vuole rendere il sistema flessibile a sviluppi futuri ed ad integrazione di nuove funzionalità rilevate dalle esigenze degli utenti.
 
-* Configurabilità
+* **Configurabilità**
 
 ## Vincoli di Implementazione
 
