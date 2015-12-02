@@ -1,17 +1,17 @@
 ##RB1: 
 Ogni Player può avere UN Tank ed ha a disposizione N algoritmi.
-* Modificablità: Si può pensare in futuro di dare la possibilità di avere più Tank.
-* Sorgente: Ideazione del gioco.
+* **Modificablità**: Si può pensare in futuro di dare la possibilità di avere più Tank.
+* **Sorgente**: Ideazione del gioco.
 
 ##RB2: 
 La partita si svolge a turni. Il sistema esegue tutti i turni in successione.
-* Modificablità: Nessuna
-* Sorgente: Ideazione del gioco.
+* **Modificablità**: Nessuna
+* **Sorgente**: Ideazione del gioco.
 
 ##RB3: 
 I tank dei 2 giocatori eseguono il turno in mutua esclusione. prima uno poi l’altro.
-* Modificablità: Nessuna
-* Sorgente: Ideazione del gioco.
+* **Modificablità**: Nessuna
+* **Sorgente**: Ideazione del gioco.
 
 ## RB: 
 la partita ha massimo 500 turni.
