@@ -47,6 +47,7 @@ i tank sono individuati dal nome (dal livello in caso di scelta casuale dell avv
  quando un colpo va a segno toglie un numero predefinito di punti vita (proporzionale al livello del tank attaccante)
 * **Modificabilità**: Nessuna
 * **Sorgente**: Ideazione del gioco.
+
 
 ## RB: 
 il turno del Player finisce quando viene eseguita una delle seguenti azioni:
@@ -57,6 +58,7 @@ il turno del Player finisce quando viene eseguita una delle seguenti azioni:
 * decisa dall’utente (Stop)
 * **Modificabilità**: Possibilità di aggiungere nuove azioni
 * **Sorgente**: Ideazione del gioco.
+
 
 ## RB: 
 In ciascun turno, ogni Tank può svolgere le seguenti azioni:
