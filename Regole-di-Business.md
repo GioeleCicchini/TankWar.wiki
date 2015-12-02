@@ -17,32 +17,37 @@ I tank dei 2 giocatori eseguono il turno in mutua esclusione. prima uno poi l’
 la partita ha massimo 500 turni.
 * **Modificabilità**: Si può pensare di modificare il numero di turni massimo a seguito di feedback
 * **Sorgente**: Ideazione del gioco.
+
 ## RB: 
 Il campo di battaglia è composto da una griglia 50x50
 * **Modificabilità**: Si può pensare di modificare la dimensione della griglia 
 * **Sorgente**: Ideazione del gioco.
+
 ## RB:
  il numero dei colpi del tank è infinito
 * **Modificabilità**: Si può pensare di limitare il numero di munizioni
 * **Sorgente**: Ideazione del gioco.
+
 ## RB:
  Ogni vittoria il tank avanza di un livello. Ogni sconfitta il tank perde un livello.
 * **Modificabilità**: Nessuna
 * **Sorgente**: Ideazione del gioco.
+
 ## RB: 
 i tank sono individuati dal nome (dal livello in caso di scelta casuale dell avversario)
 * **Modificabilità**: Nessuna
 * **Sorgente**: Ideazione del gioco.
+
 ## RB:
  il tank ha una vita proporzionale al suo livello
 * **Modificabilità**: Nessuna
 * **Sorgente**: Ideazione del gioco.
+
 ## RB:
  quando un colpo va a segno toglie un numero predefinito di punti vita (proporzionale al livello del tank attaccante)
 * **Modificabilità**: Nessuna
 * **Sorgente**: Ideazione del gioco.
 
-
 ## RB: 
 il turno del Player finisce quando viene eseguita una delle seguenti azioni:
 * movimento in avanti
