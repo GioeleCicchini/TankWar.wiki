@@ -1,33 +1,46 @@
 ##RB1: 
-Ogni Player può avere UN Tank ed ha a disposizione N algoritmi.
-* **Modificablità**: Si può pensare in futuro di dare la possibilità di avere più Tank.
+Ogni Player può avere un Tank ed ha a disposizione N algoritmi.
+* **Modificabilità**: Si può pensare in futuro di dare la possibilità di avere più Tank.
 * **Sorgente**: Ideazione del gioco.
 
 ##RB2: 
 La partita si svolge a turni. Il sistema esegue tutti i turni in successione.
-* **Modificablità**: Nessuna
+* **Modificabilità**: Nessuna
 * **Sorgente**: Ideazione del gioco.
 
 ##RB3: 
 I tank dei 2 giocatori eseguono il turno in mutua esclusione. prima uno poi l’altro.
-* **Modificablità**: Nessuna
+* **Modificabilità**: Nessuna
 * **Sorgente**: Ideazione del gioco.
 
-## RB: 
+## RB4: 
 la partita ha massimo 500 turni.
+* **Modificabilità**: Si può pensare di modificare il numero di turni massimo a seguito di feedback
+* **Sorgente**: Ideazione del gioco.
 ## RB: 
 Il campo di battaglia è composto da una griglia 50x50
+* **Modificabilità**: Si può pensare di modificare la dimensione della griglia 
+* **Sorgente**: Ideazione del gioco.
 ## RB:
  il numero dei colpi del tank è infinito
+* **Modificabilità**: Si può pensare di limitare il numero di munizioni
+* **Sorgente**: Ideazione del gioco.
 ## RB:
  Ogni vittoria il tank avanza di un livello. Ogni sconfitta il tank perde un livello.
+* **Modificabilità**: Nessuna
+* **Sorgente**: Ideazione del gioco.
 ## RB: 
 i tank sono individuati dal nome (dal livello in caso di scelta casuale dell avversario)
+* **Modificabilità**: Nessuna
+* **Sorgente**: Ideazione del gioco.
 ## RB:
  il tank ha una vita proporzionale al suo livello
+* **Modificabilità**: Nessuna
+* **Sorgente**: Ideazione del gioco.
 ## RB:
- quando un colpo va a segno toglie un numero predefinito di punti vita (proporzionale al livello raggiunto)
-
+ quando un colpo va a segno toglie un numero predefinito di punti vita (proporzionale al livello del tank attaccante)
+* **Modificabilità**: Nessuna
+* **Sorgente**: Ideazione del gioco.
 
 
 ## RB: 
@@ -37,6 +50,8 @@ il turno del Player finisce quando viene eseguita una delle seguenti azioni:
 * girarsi di 90 gradi
 * sparare
 * decisa dall’utente (Stop)
+* **Modificabilità**: Possibilità di aggiungere nuove azioni
+* **Sorgente**: Ideazione del gioco.
 
 ## RB: 
 In ciascun turno, ogni Tank può svolgere le seguenti azioni:
@@ -47,3 +62,5 @@ Sulla base di queste informazioni, si potrà programmare il proprio Tank facendo
 * Girarsi: Il Tank può volgere la sua direzione in una qualsiasi delle 4 direzioni (Nord ,Sud, Ovest, Est)
 * Avanzare: Il Tank avanza sul campo di gioco di un numero predefinito di passi (proporzionale al livello raggiunto)
 * Sparare: Il Tank spara un colpo con una gittata proporzionale al suo livello
+* **Modificabilità**: possibilità di aggiungere nuove azioni
+* **Sorgente**: Ideazione del gioco.
