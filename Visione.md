@@ -1,0 +1,17 @@
+**### Introduzione**
+
+Vogliamo realizzare un code-game basato sulla programmazione di carri armati robot. Il gioco consiste nel programmare dei Tank e farli combattere in un campo di battaglia virtuale. Gli utenti, in un primo momento, programmeranno le strategie del loro Tank. Verranno fornite agli utenti delle istruzioni atomiche, basate su sistemi di sensori e cannoni, le quali potranno essere combinate in modo da formare degli algoritmi di battaglia.  
+Una volta creato il Tank, questo sarà pronto a scendere in battaglia ed eseguirà automaticamente l’algoritmo impostato dall’utente. I campi da gioco saranno tutti riconducibili a griglie. Il sistema assegnerà un avversario ed un campo di battaglia, con un sistema di matchmaking, sulla base del livello raggiunto dal Tank.  
+Vincendo battaglie, infatti, il Tank salirà di livello. Potrà disporre di armi sempre più potenti e di algoritmi più performanti, ma affronterà, in questo modo, avversari sempre più temibili e combatterà in terreni sempre più complessi.
+
+### **Obiettivi del progetto**
+
+Vogliamo fare in modo che sempre più utenti si possano divertire con l'utilizzo del nostro sistema. Vogliamo stimolare la competitività nel creare strategie sempre migliori. A tal fine, i meccanismi di gioco forniti dovranno essere bilanciati. In particolare si forniranno degli strumenti agli utenti nè troppo performanti (che farebbero terminare i match in brevissimo tempo) nè troppo banali (che limiterebbero l'espressione della bravura nella creazione della Strategia e al tempo stesso annoierebbero i giocatori con partite interminabili). 
+
+### **Fase preliminare: Ideazione delle dinamiche di gioco**
+
+Prima di procedere nell' ideazione del progetto, il team si è concentrato nell'ideazione del "gioco" in se per se. A questo scopo sono stati utilizzati dei "prototipi cartacei" con cui simulare battaglie.
+
+![](https://drive.google.com/file/d/0B_dHzuuATPGbckhQMm42NjZSQWM/view?usp=sharing)
+
+Sono state svolte alcune battaglie di prova, nelle quali il team ha cercato di concepire quali possano essere le risorse da assemblare a disposizione degli utenti finali.
