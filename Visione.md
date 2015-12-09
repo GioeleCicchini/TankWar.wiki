@@ -1,4 +1,4 @@
-**### Introduzione**
+### **Introduzione**
 
 Vogliamo realizzare un code-game basato sulla programmazione di carri armati robot. Il gioco consiste nel programmare dei Tank e farli combattere in un campo di battaglia virtuale. Gli utenti, in un primo momento, programmeranno le strategie del loro Tank. Verranno fornite agli utenti delle istruzioni atomiche, basate su sistemi di sensori e cannoni, le quali potranno essere combinate in modo da formare degli algoritmi di battaglia.  
 Una volta creato il Tank, questo sarà pronto a scendere in battaglia ed eseguirà automaticamente l’algoritmo impostato dall’utente. I campi da gioco saranno tutti riconducibili a griglie. Il sistema assegnerà un avversario ed un campo di battaglia, con un sistema di matchmaking, sulla base del livello raggiunto dal Tank.  
