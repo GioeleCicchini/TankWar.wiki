@@ -1,5 +1,5 @@
 ##RB1: 
-Ogni Player può avere un Tank ed ha a disposizione N algoritmi.
+Ogni Player può avere un Tank ed ha a disposizione N strategie.
 * **Modificabilità**: Si può pensare in futuro di dare la possibilità di avere più Tank.
 * **Sorgente**: Ideazione del gioco.
 
@@ -9,12 +9,12 @@ La partita si svolge a turni. Il sistema esegue tutti i turni in successione.
 * **Sorgente**: Ideazione del gioco.
 
 ##RB3: 
-I tank dei 2 giocatori eseguono il turno in mutua esclusione. prima uno poi l’altro.
+I tank dei 2 giocatori eseguono il turno in mutua esclusione. Prima uno poi l’altro.
 * **Modificabilità**: Nessuna
 * **Sorgente**: Ideazione del gioco.
 
 ## RB4: 
-la partita ha massimo 500 turni.
+La partita ha massimo 500 turni.
 * **Modificabilità**: Si può pensare di modificare il numero di turni massimo a seguito di feedback
 * **Sorgente**: Ideazione del gioco.
 
@@ -34,23 +34,23 @@ Il campo di battaglia è composto da una griglia 50x50
 * **Sorgente**: Ideazione del gioco.
 
 ## RB: 
-i tank sono individuati dal nome (dal livello in caso di scelta casuale dell avversario)
+I tank sono individuati dal nome (dal livello in caso di scelta casuale dell avversario)
 * **Modificabilità**: Nessuna
 * **Sorgente**: Ideazione del gioco.
 
 ## RB:
- il tank ha una vita proporzionale al suo livello
+ Il tank ha una vita proporzionale al suo livello
 * **Modificabilità**: Nessuna
 * **Sorgente**: Ideazione del gioco.
 
 ## RB:
- quando un colpo va a segno toglie un numero predefinito di punti vita (proporzionale al livello del tank attaccante)
+ Quando un colpo va a segno toglie un numero predefinito di punti vita (proporzionale al livello del tank attaccante)
 * **Modificabilità**: Nessuna
 * **Sorgente**: Ideazione del gioco.
 
 
 ## RB: 
-il turno del Player finisce quando viene eseguita una delle seguenti azioni:
+Il turno del Player finisce quando viene eseguita una delle seguenti azioni:
 * movimento in avanti
 * movimento indietro
 * girarsi di 90 gradi
