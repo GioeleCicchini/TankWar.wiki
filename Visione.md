@@ -6,11 +6,11 @@ Vincendo battaglie, infatti, il Tank salirà di livello. Potrà disporre di armi
 
 ### **Obiettivi del progetto**
 
-Vogliamo fare in modo che sempre più utenti si possano divertire con l'utilizzo del nostro sistema. Vogliamo stimolare la competitività nel creare strategie sempre migliori. A tal fine, i meccanismi di gioco forniti dovranno essere bilanciati. In particolare si forniranno degli strumenti agli utenti nè troppo performanti (che farebbero terminare i match in brevissimo tempo) nè troppo banali (che limiterebbero l'espressione della bravura nella creazione della Strategia e al tempo stesso annoierebbero i giocatori con partite interminabili). 
+Vogliamo fare in modo che sempre più utenti si possano divertire con l'utilizzo del nostro sistema. Vogliamo stimolare la competitività nel creare strategie sempre migliori. A tal fine, i meccanismi di gioco forniti dovranno essere bilanciati. In particolare si forniranno degli strumenti agli utenti né troppo performanti (che farebbero terminare i match in brevissimo tempo) né troppo banali (che limiterebbero l'espressione della bravura nella creazione della Strategia e al tempo stesso annoierebbero i giocatori con partite interminabili). 
 
 ### **Fase preliminare: Ideazione delle dinamiche di gioco**
 
-Prima di procedere nell' ideazione del progetto, il team si è concentrato nell'ideazione del "gioco" in se per se. A questo scopo sono stati utilizzati dei "prototipi cartacei" con cui simulare battaglie.
+Prima di procedere nell'ideazione del progetto, il team si è concentrato nell'ideazione del "gioco" in se per se. A questo scopo sono stati utilizzati dei "prototipi cartacei" con cui simulare battaglie.
 
 
 
