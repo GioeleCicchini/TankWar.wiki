@@ -12,6 +12,6 @@ Vogliamo fare in modo che sempre più utenti si possano divertire con l'utilizzo
 
 Prima di procedere nell'ideazione del progetto, il team si è concentrato nell'ideazione del "gioco" in se per se. A questo scopo sono stati utilizzati dei "prototipi cartacei" con cui simulare battaglie.
 
-
+![Prima simulazione (1)](https://github.com/GioeleCicchini/TankWar/blob/master/VisioneResources/20151204_174821.jpg)
 
 Sono state svolte alcune battaglie di prova, nelle quali il team ha cercato di concepire quali possano essere le risorse da assemblare a disposizione degli utenti finali.
