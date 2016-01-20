@@ -22,4 +22,6 @@ Prima di procedere nell'ideazione del progetto, il team si è concentrato nell'i
 
 Sono state svolte alcune battaglie di prova, nelle quali il team ha cercato di concepire quali possano essere le risorse da assemblare a disposizione degli utenti finali.
 
-ivfdivbfdiv
+### **A chi è destinata l'applicazione**
+
+A noi
