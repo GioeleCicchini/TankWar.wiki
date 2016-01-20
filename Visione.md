@@ -21,3 +21,5 @@ Prima di procedere nell'ideazione del progetto, il team si è concentrato nell'i
 ![Prima simulazione (2)](https://github.com/GioeleCicchini/TankWar/blob/master/VisioneResources/20151204_174900.jpg)
 
 Sono state svolte alcune battaglie di prova, nelle quali il team ha cercato di concepire quali possano essere le risorse da assemblare a disposizione degli utenti finali.
+
+ivfdivbfdiv
