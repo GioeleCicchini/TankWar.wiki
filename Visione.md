@@ -24,4 +24,12 @@ Sono state svolte alcune battaglie di prova, nelle quali il team ha cercato di c
 
 ### **A chi è destinata l'applicazione**
 
-A noi
+L'Applicazione è destinata a chiunque voglia divertirsi attraverso questo gioco per pc. Immaginiamo che l'utenza prediliga giochi basati sull'ideazione di strategie. A tal fine intendiamo creare competizione tra gli utenti, stimolandoli nel creare strategie sempre migliori. Non è necessaria una grande conoscenza dei linguagi di programmazione in quanto le strategie sono costituite da blocchi di operazioni elementari, comprensibili a tutti.
+
+### **Altri Stackeholders del Sistema**
+
+Immaginiamo che altre figure interessate all' utilizzo del Sistema possano essere degli Utenti non ancora registrati e gli Amministratori del Sistema Stesso.
+
+### **Necessità degli Utenti del Sistema**
+
+**Player** Ha la necessità di poter ideare e reg
