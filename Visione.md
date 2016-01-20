@@ -28,8 +28,14 @@ L'Applicazione è destinata a chiunque voglia divertirsi attraverso questo gioco
 
 ### **Altri Stackeholders del Sistema**
 
-Immaginiamo che altre figure interessate all' utilizzo del Sistema possano essere degli Utenti non ancora registrati e gli Amministratori del Sistema Stesso.
+Immaginiamo che altre figure interessate all'utilizzo del Sistema possano essere degli Utenti non ancora registrati e gli Amministratori del Sistema Stesso.
 
 ### **Necessità degli Utenti del Sistema**
 
-**Player** Ha la necessità di poter ideare e reg
+**Player** Ha la necessità di potersi autenticare al Sistema e, in seguito, ideare e registrare le proprie strategie e assegnarle ai propri Tank. Infine deve poter simulare delle battaglie e verificare l'esito dei battaglie effettuate in passato.
+
+**Amministratore** Ha la necessità di autenticarsi in modo da creare campi da gioco ed effettuare la gestione degli Utenti registrati.
+
+**Utente non Registrato** Ha la necessità di registrarsi nel Sistema, in modo da potersi autenticare in futuro ed usufruire delle funzionalità riservate agli utenti registrati.
+
+Dall'analisi di queste necessità è scaturito il Modello dei Casi d'Uso.
