@@ -1,0 +1,1 @@
+Player, Strategia, Sistema, Condizioni, Azioni, Risultato, Azione di Default, Nome per identificare la strategia corrente, Ideazione della Strategia, Errore, combinazione di condizioni, connessione, stato di completamento, accesso, momento di svolgimento battaglia, Catalogo delle mappe, Campo di Battaglia, Casella
