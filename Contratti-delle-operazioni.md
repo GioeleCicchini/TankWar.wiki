@@ -1,0 +1,1 @@
+# Il Player inizia la creazione di una nuova Strategia.#
