@@ -14,7 +14,7 @@
 
 # CO2: scegliCondizione#
 
-**Operazione** scegliCondizione()
+**Operazione** scegliCondizione(string idCond)
 
 **Riferimenti** casi d'uso: Creare Strategia
 
