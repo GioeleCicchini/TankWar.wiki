@@ -14,7 +14,7 @@
 
 # CO2: scegliCondizione#
 
-**Operazione** scegliCondizione(string idType, List Valori)
+**Operazione** scegliCondizione(string idTypeCond, List Valori)
 
 **Riferimenti** casi d'uso: Creare Strategia
 
@@ -27,7 +27,7 @@
 
 # CO3: associaAzione#
 
-**Operazione** associaAzione(Condizione c)
+**Operazione** associaAzione(string idTypeAz, string idCond, List Valori)
 
 **Riferimenti** casi d'uso: Creare Strategia
 
