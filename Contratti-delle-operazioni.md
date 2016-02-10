@@ -40,7 +40,7 @@
 
 # CO4: scegliAzioneDefault#
 
-**Operazione** scegliAzioneDefault()
+**Operazione** scegliAzioneDefault(string idTypeAz, List Valori)
 
 **Riferimenti** casi d'uso: Creare Strategia
 
