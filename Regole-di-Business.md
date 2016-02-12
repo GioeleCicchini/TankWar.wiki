@@ -71,3 +71,6 @@ Sulla base di queste informazioni, si potrà programmare il proprio Tank facendo
 * Sparare: Il Tank spara un colpo con una gittata proporzionale al suo livello
 * **Modificabilità**: possibilità di aggiungere nuove azioni
 * **Sorgente**: Ideazione del gioco.
+
+## RB:
+Ci sarà una possibilità di fare partite multiplayer. Con più tank presenti sullo stesso campo di battaglia.
