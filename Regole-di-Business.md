@@ -74,3 +74,26 @@ Sulla base di queste informazioni, si potrà programmare il proprio Tank facendo
 
 ## RB:
 Ci sarà una possibilità di fare partite multiplayer. Con più tank presenti sullo stesso campo di battaglia.
+
+## RB:
+Le condizioni che si possono utilizzare nell'ideazione della strategia sono:
+* Se Nemico avanti: restituisce true se il nemico si trova in tutto il semicampo avanti rispetto alla posizione del tank
+*Se Nemico destra
+*Se nemico sinistra
+*Se Nemico dietro
+*Se nemico in linea di tiro: é true se il nemico si trova esattamente avanti sulla stessa linea del tank, ma deve essere entro x caselle (le quali coprono il raggio di sparo del tank). Per adesso questo raggio è di 3 caselle.
+*Ostacolo casella adiacente avanti
+*Ostacolo casella adiacente destra
+*Ostacolo casella adiacente sinistra
+*Ostacolo casella adiacente dietro
+*Ho bombe rimanenti (Per adesso ne sono 10 in tutto)
+*Sto su una mia bomba
+
+Le azioni che si possono utilizzare nell'ideazione della strategia sono:
+*Avanza avanti
+*Avanza a destra
+*Avanza a sinistra
+*Avanza dietro 
+*Spara. Per adesso raggio 3 caselle
+*Lascia bomba. Per adesso la scorta max è do 10 bombe
+*Temporeggia
