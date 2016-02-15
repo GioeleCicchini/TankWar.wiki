@@ -88,6 +88,7 @@ Le condizioni che si possono utilizzare nell'ideazione della strategia sono:
 * Ostacolo casella adiacente dietro
 * Ho bombe rimanenti (Per adesso ne sono 10 in tutto)
 * Sto su una mia bomba
+* Condizione di default
 
 Le azioni che si possono utilizzare nell'ideazione della strategia sono:
 * Avanza avanti
