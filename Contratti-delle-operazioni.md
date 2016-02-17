@@ -68,7 +68,19 @@
 * è stata creata un'istanza cv di Condizione (sempre vera) (creazione di istanza).
 * a è stata associata ad cv (associazione formata).
 
-# CO6: inserisciNomeStrategia#
+# CO6: rimuoviComponente#
+
+**Operazione** rimuoviComponente(string id)
+
+**Riferimenti** casi d'uso: Creare Strategia
+
+**Precondizioni** è in corso l'ideazione di una strategia
+
+**PostCondizioni:**
+
+* è stata rimossa l'istanza c di IStrategiaComponent dalla Strategia attuale
+
+# CO7: inserisciNomeStrategia#
 
 **Operazione** inserisciNomeStrategia(string nomeStrategia)
 
@@ -80,7 +92,7 @@
 
 * s.nome è diventato nomeStrategia (modifica di attributo).
 
-# CO7: terminaStrategia#
+# CO8: terminaStrategia#
 
 **Operazione** terminaStrategia()
 
