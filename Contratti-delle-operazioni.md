@@ -28,7 +28,7 @@
 * è stata creata un'istanza c di Condizione (creazione di istanza).
 * c è stata associata ad s nella giusta sequenza (associazione formata).
 
-# CO2: scegliCondizioneAnnidata#
+# CO3: scegliCondizioneAnnidata#
 
 **Operazione** scegliCondizioneAnnidata(string idTypeCond, string idCondPadre, List Valori)
 
@@ -41,7 +41,7 @@
 * è stata creata un'istanza c di Condizione (creazione di istanza).
 * c è stata associata all'istanza della Condizione padre.
 
-# CO3: associaAzione#
+# CO4: associaAzione#
 
 **Operazione** associaAzione(string idTypeAz, string idCond, List Valori)
 
@@ -54,7 +54,7 @@
 * è stata creata un'istanza a di Azione (creazione di istanza).
 * a è stata associata ad c (associazione formata).
 
-# CO4: scegliAzioneDefault#
+# CO5: scegliAzioneDefault#
 
 **Operazione** scegliAzioneDefault(string idTypeAz, List Valori)
 
@@ -68,7 +68,7 @@
 * è stata creata un'istanza cv di Condizione (sempre vera) (creazione di istanza).
 * a è stata associata ad cv (associazione formata).
 
-# CO5: inserisciNomeStrategia#
+# CO6: inserisciNomeStrategia#
 
 **Operazione** inserisciNomeStrategia(string nomeStrategia)
 
@@ -80,7 +80,7 @@
 
 * s.nome è diventato nomeStrategia (modifica di attributo).
 
-# CO6: terminaStrategia#
+# CO7: terminaStrategia#
 
 **Operazione** terminaStrategia()
 
