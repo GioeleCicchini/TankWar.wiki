@@ -28,6 +28,19 @@
 * è stata creata un'istanza c di Condizione (creazione di istanza).
 * c è stata associata ad s nella giusta sequenza (associazione formata).
 
+# CO2: scegliCondizioneAnnidata#
+
+**Operazione** scegliCondizioneAnnidata(string idTypeCond, string idCondPadre, List Valori)
+
+**Riferimenti** casi d'uso: Creare Strategia
+
+**Precondizioni** è in corso l'ideazione di una strategia
+
+**Postcondizioni:**
+
+* è stata creata un'istanza c di Condizione (creazione di istanza).
+* c è stata associata all'istanza della Condizione padre.
+
 # CO3: associaAzione#
 
 **Operazione** associaAzione(string idTypeAz, string idCond, List Valori)
