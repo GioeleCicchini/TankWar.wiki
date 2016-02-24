@@ -17,7 +17,7 @@
 
 # CO2: scegliCondizione#
 
-**Operazione** scegliCondizione(string idTypeCond, List Valori)
+**Operazione** scegliCondizione(string idTypeCond, boolean vera, List Valori)
 
 **Riferimenti** casi d'uso: Creare Strategia
 
@@ -30,7 +30,7 @@
 
 # CO3: scegliCondizioneAnnidata#
 
-**Operazione** scegliCondizioneAnnidata(string idTypeCond, string idCondPadre, List Valori)
+**Operazione** scegliCondizioneAnnidata(string idTypeCond, string idCondPadre, boolean vera, List Valori)
 
 **Riferimenti** casi d'uso: Creare Strategia
 
