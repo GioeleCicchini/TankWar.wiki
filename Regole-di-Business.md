@@ -19,12 +19,17 @@ La partita ha massimo 500 turni.
 * **Sorgente**: Ideazione del gioco.
 
 ## RB: 
-Il campo di battaglia è composto da una griglia 50x50
+Il campo di battaglia è composto da una griglia 8x8
 * **Modificabilità**: Si può pensare di modificare la dimensione della griglia 
 * **Sorgente**: Ideazione del gioco.
 
 ## RB:
  il numero dei colpi del tank è infinito
+* **Modificabilità**: Si può pensare di limitare il numero di munizioni
+* **Sorgente**: Ideazione del gioco.
+
+## RB:
+il tank ha a disposizione 10 bombe da piazzare durante la battaglia.
 * **Modificabilità**: Si può pensare di limitare il numero di munizioni
 * **Sorgente**: Ideazione del gioco.
 
@@ -48,6 +53,11 @@ I tank sono individuati dal nome (dal livello in caso di scelta casuale dell avv
 * **Modificabilità**: Nessuna
 * **Sorgente**: Ideazione del gioco.
 
+## RB:
+ I campi di battaglia (suddivisi per livello) sono tutti ideati, realizzati e memorizzati dagli amministratori.
+* **Modificabilità**: Nessuna
+* **Sorgente**: Ideazione del gioco.
+
 
 ## RB: 
 Il turno del Player finisce quando viene eseguita una delle seguenti azioni:
@@ -58,6 +68,12 @@ Il turno del Player finisce quando viene eseguita una delle seguenti azioni:
 * decisa dall’utente (Stop)
 * **Modificabilità**: Possibilità di aggiungere nuove azioni
 * **Sorgente**: Ideazione del gioco.
+
+## RB:
+Per dei livelli più elevati possono esserci partite in cui sullo stesso campo combattano più tank
+* **Modificabilità**: 
+* **Sorgente**: Ideazione del gioco.
+
 
 
 ## RB: 
