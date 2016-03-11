@@ -32,7 +32,7 @@ Immaginiamo che altre figure interessate all'utilizzo del Sistema possano essere
 
 ### **Necessità degli Utenti del Sistema**
 
-**Player** Ha la necessità di potersi autenticare al Sistema e, in seguito, ideare e registrare le proprie strategie e assegnarle ai propri Tank. Infine deve poter simulare delle battaglie e verificare l'esito dei battaglie effettuate in passato.
+**Player** Ha la necessità di potersi autenticare al Sistema e, in seguito, ideare e registrare le proprie strategie e assegnarle al proprio Tank. Infine deve poter simulare delle battaglie e verificare l'esito dei battaglie effettuate in passato.
 
 **Amministratore** Ha la necessità di autenticarsi in modo da creare campi da gioco ed effettuare la gestione degli Utenti registrati.
 
