@@ -23,9 +23,12 @@ Si vuole rendere il sistema flessibile a sviluppi futuri ed ad integrazione di n
 
 ## Vincoli di Implementazione
 
-I leader di TankWar hanno deciso di adottare tecnologia Java, la quale garantisce la massima portabilità e la massima adattabilità ai principi dell'Ingegneria del Software:
-* Client: Dominio implementato in Java puro, Vista implementata mediante l'utilizzo del GUI Framework JavaFX.
-* Server: Classi Java che si interfacciano con il middleware Hibernate. La persistenza è così garantita attraverso un servizio di Object-relational Mapping.
+I leader di TankWar hanno deciso di adottare tecnologia Java, la quale garantisce la massima portabilità e la massima adattabilità ai principi dell'Ingegneria del Software.
+
+L'Architettura fisica dell'applicazione è distribuita su 3 tier: Client, Server e Database Relazionale.
+* **Client**: Dominio implementato in Java puro, Vista implementata mediante l'utilizzo del GUI Framework JavaFX.
+* **Server**: Classi Java che si interfacciano con il middleware Hibernate. La persistenza è così garantita attraverso un servizio di Object-relational Mapping.
+* **DataBase**: servizio fornito da mySql.
 
 ## Componenti Acquistati
 
