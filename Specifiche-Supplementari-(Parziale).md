@@ -23,13 +23,17 @@ Si vuole rendere il sistema flessibile a sviluppi futuri ed ad integrazione di n
 
 ## Vincoli di Implementazione
 
-I leader di Tank War hanno deciso di adottare tecnologia GWT (Google Web Toolkit)  per sollevarsi da problematiche basi che si presentano nell’implementazione di applicazioni web.
+I leader di TankWar hanno deciso di adottare tecnologia Java, la quale garantisce la massima portabilità e la massima adattabilità ai principi dell'Ingegneria del Software:
+*Client: Dominio implementato in Java puro, Vista implementata mediante l'utilizzo del GUI Framework JavaFX.
+*Server: Classi Java che si interfacciano con il middleware Hibernate. La persistenza è così garantita attraverso un servizio di Object-relational Mapping.
 
 ## Componenti Acquistati
 
 ## Componenti Open Source
+*Hibernate
 
 ## Interfacce
+*JavaFX
 
 ## Aspetti Legali
 
