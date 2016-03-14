@@ -1,6 +1,6 @@
-# CO1: iniziaBattaglia#
+# CO1: iniziaImpostareBattaglia#
 
-**Operazione** iniziaBattaglia()
+**Operazione** iniziaImpostareBattaglia()
 
 **Riferimenti** casi d'uso: Simulare Battaglia
 
@@ -17,6 +17,20 @@
 
 # CO2: scegliStrategia#
 
-# CO3: iniziaSimulazioneBattaglia#
+**Operazione** scegliStrategia()
 
-# CO4: iniziaBattaglia#
+**Riferimenti** casi d'uso: Simulare Battaglia
+
+**Precondizioni** none
+
+**Postcondizioni:** 
+
+# CO3: iniziaBattaglia#
+
+**Operazione** iniziaBattaglia()
+
+**Riferimenti** casi d'uso: Simulare Battaglia
+
+**Precondizioni** none
+
+**Postcondizioni:** 
