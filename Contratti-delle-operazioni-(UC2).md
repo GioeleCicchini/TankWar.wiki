@@ -8,12 +8,9 @@
 
 **Postcondizioni:** 
 
-* è stata creata un'istanza s di Strategia (creazione di istanza).
-* s è stata associata con il Player (associazione formata).
-* s.isComplete è stata inizializzata a FALSE (modifica di attributo).
-* La lista s.componenti è stata inizializzata vuota (modifica di attributo)
-* è stata creata un'istanza cd (Condizione di Default) di ICondizione (creazione di istanza)
-* cd è stata associata alla Strategia s (associazione formata)
+* è stata creata un'istanza b di Battaglia (creazione di istanza).
+* Il Tank del Player è stato associato con b (associazione formata).
+* b.terminata è stata inizializzata a FALSE (modifica di attributo).
 
 # CO2: scegliStrategia#
 
@@ -21,9 +18,11 @@
 
 **Riferimenti** casi d'uso: Simulare Battaglia
 
-**Precondizioni** none
+**Precondizioni** Sono state mostrate all'utente le sue Strategie tra le quali può scegliere
 
 **Postcondizioni:** 
+
+* 
 
 # CO3: iniziaBattaglia#
 
