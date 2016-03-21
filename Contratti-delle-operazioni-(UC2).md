@@ -43,8 +43,7 @@
 
 * Vengono effettuati ciclicamente dei turni con le relative modifiche agli oggetti caratterizzanti la battaglia (Tank, turno e battaglia)
 * Al termine della battaglia è stato settato terminata a TRUE (modifica di attributo)
-* è stata creata un'istanza r di Risultato (creazione di istanza)
-* r è stata associata alla battaglia b (associazione formata)
+* è stato modificato correttamente l'attributo risultato (modifica di attributo)
 
 # CO4: faiSimulazioniStatistiche#
 
