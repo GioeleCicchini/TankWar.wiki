@@ -7,6 +7,6 @@ La flessibilità è intrinseca nel meccanismo di gaming:
 * Tank customizzabili dall’utente in molteplici combinazioni
 * Strategie di gioco dipendenti dagli algoritmi-utente
 
-Gioele Cicchini  
-Beniamino Negrini  
-Emanuele Fianco
+Gioele Cicchini
+Emanuele Fianco  
+Beniamino Negrini
