@@ -18,48 +18,48 @@ La partita ha massimo 500 turni.
 * **Modificabilità**: Si può pensare di modificare il numero di turni massimo a seguito di feedback
 * **Sorgente**: Ideazione del gioco.
 
-## RB: 
+## RB5: 
 Il campo di battaglia è composto da una griglia 8x8
 * **Modificabilità**: Si può pensare di modificare la dimensione della griglia 
 * **Sorgente**: Ideazione del gioco.
 
-## RB:
+## RB6:
  il numero dei colpi del tank è infinito
 * **Modificabilità**: Si può pensare di limitare il numero di munizioni
 * **Sorgente**: Ideazione del gioco.
 
-## RB:
+## RB7:
 il tank ha a disposizione 10 bombe da piazzare durante la battaglia.
 * **Modificabilità**: Si può pensare di limitare il numero di munizioni
 * **Sorgente**: Ideazione del gioco.
 
-## RB:
+## RB8:
  Ogni vittoria il tank avanza di un livello. Ogni sconfitta il tank perde un livello.
 * **Modificabilità**: Nessuna
 * **Sorgente**: Ideazione del gioco.
 
-## RB: 
+## RB9: 
 I tank sono individuati dal nome (dal livello in caso di scelta casuale dell avversario)
 * **Modificabilità**: Nessuna
 * **Sorgente**: Ideazione del gioco.
 
-## RB:
+## RB10:
  Il tank ha una vita proporzionale al suo livello
 * **Modificabilità**: Nessuna
 * **Sorgente**: Ideazione del gioco.
 
-## RB:
+## RB11:
  Quando un colpo va a segno toglie un numero predefinito di punti vita (proporzionale al livello del tank attaccante)
 * **Modificabilità**: Nessuna
 * **Sorgente**: Ideazione del gioco.
 
-## RB:
+## RB12:
  I campi di battaglia (suddivisi per livello) sono tutti ideati, realizzati e memorizzati dagli amministratori.
 * **Modificabilità**: Nessuna
 * **Sorgente**: Ideazione del gioco.
 
 
-## RB: 
+## RB13: 
 Il turno del Player finisce quando viene eseguita una delle seguenti azioni:
 * movimento in avanti
 * movimento indietro
@@ -69,14 +69,14 @@ Il turno del Player finisce quando viene eseguita una delle seguenti azioni:
 * **Modificabilità**: Possibilità di aggiungere nuove azioni
 * **Sorgente**: Ideazione del gioco.
 
-## RB:
+## RB14:
 Per dei livelli più elevati possono esserci partite in cui sullo stesso campo combattano più tank
 * **Modificabilità**: 
 * **Sorgente**: Ideazione del gioco.
 
 
 
-## RB: 
+## RB15: 
 In ciascun turno, ogni Tank può svolgere le seguenti azioni:
 Attuazione Sensore: Rileva la presenza di nemici nel suo raggio di azione (idealmente una “+” con al centro il Tank stesso)
 Rilevamento: Rilevare alcuni attributi propri o dell’avversario come la vita, orientamento etc..
@@ -88,10 +88,10 @@ Sulla base di queste informazioni, si potrà programmare il proprio Tank facendo
 * **Modificabilità**: possibilità di aggiungere nuove azioni
 * **Sorgente**: Ideazione del gioco.
 
-## RB:
+## RB16:
 Ci sarà una possibilità di fare partite multiplayer. Con più tank presenti sullo stesso campo di battaglia.
 
-## RB:
+## RB17:
 Le condizioni che si possono utilizzare nell'ideazione della strategia sono:
 * Se Nemico avanti: restituisce true se il nemico si trova in tutto il semicampo avanti rispetto alla posizione del tank
 * Se Nemico destra
